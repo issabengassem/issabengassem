@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=issabengassem&label=Profile%20views&color=0e75b6&style=flat" alt="issabengassem" /> </p>
 
-- 🔭 I’m currently working on [Tuglo]([https://reservecut.me/](https://tuiglo.netlify.app/))
+- 🔭 I’m currently working on [Tuiglo]([https://reservecut.me/](https://tuiglo.netlify.app/))
 
 - 🌱 I’m currently learning **Deep Learning**
   
